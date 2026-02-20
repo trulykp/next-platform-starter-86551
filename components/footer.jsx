@@ -2,13 +2,16 @@ import Link from 'next/link';
 
 export function Footer() {
     return (
-        <footer className="pt-16 pb-12 sm:pt-24 sm:pb-16">
-            <p className="text-sm">
+        <footer className="pt-12 pb-8 sm:pt-16 sm:pb-12">
+            <p className="text-sm text-white/40">
+                Powered by{' '}
                 <Link
-                    href="https://docs.netlify.com/frameworks/next-js/overview/"
-                    className="decoration-dashed text-primary underline-offset-8"
+                    href="https://docs.netlify.com/build/ai-gateway/overview/"
+                    className="text-primary/70 hover:text-primary no-underline transition-colors"
+                    target="_blank"
+                    rel="noopener noreferrer"
                 >
-                    Next.js on Netlify
+                    Netlify AI Gateway
                 </Link>
             </p>
         </footer>
